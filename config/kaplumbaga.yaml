@@ -1,0 +1,7 @@
+/kt1/daire_param:
+  ros__parameters:
+    donus_hizi: 1.5
+
+/kt2/daire_param:
+  ros__parameters:
+    donus_hizi: -0.8
